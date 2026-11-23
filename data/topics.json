@@ -1,11 +1,6 @@
 {
   "queue": [
     {
-      "id": "t19",
-      "category": "AI & MARKETING",
-      "topic": "How to build an AI creative testing pipeline from scratch"
-    },
-    {
       "id": "t20",
       "category": "TIKTOK",
       "topic": "What TikTok's algorithm rewards in 2026 that it didn't in 2024"
@@ -237,6 +232,13 @@
       "topic": "Branded search campaigns: defending market share vs growing it",
       "slug": "branded-search-defends-share-not-growth",
       "published": "2026-11-16"
+    },
+    {
+      "id": "t19",
+      "category": "AI & MARKETING",
+      "topic": "How to build an AI creative testing pipeline from scratch",
+      "slug": "build-ai-creative-testing-pipeline",
+      "published": "2026-11-23"
     }
   ]
 }
