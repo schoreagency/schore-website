@@ -1,11 +1,6 @@
 {
   "queue": [
     {
-      "id": "t20",
-      "category": "TIKTOK",
-      "topic": "What TikTok's algorithm rewards in 2026 that it didn't in 2024"
-    },
-    {
       "id": "t21",
       "category": "INDUSTRY",
       "topic": "What brand safety means for AI-generated content"
@@ -239,6 +234,13 @@
       "topic": "How to build an AI creative testing pipeline from scratch",
       "slug": "build-ai-creative-testing-pipeline",
       "published": "2026-11-23"
+    },
+    {
+      "id": "t20",
+      "category": "TIKTOK",
+      "topic": "What TikTok's algorithm rewards in 2026 that it didn't in 2024",
+      "slug": "tiktok-rewards-micro-niche-hooks-2026",
+      "published": "2026-11-30"
     }
   ]
 }
