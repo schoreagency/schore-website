@@ -1,11 +1,6 @@
 {
   "queue": [
     {
-      "id": "t21",
-      "category": "INDUSTRY",
-      "topic": "What brand safety means for AI-generated content"
-    },
-    {
       "id": "t22",
       "category": "META ADS",
       "topic": "Building a UGC pipeline that doesn't rely on influencers"
@@ -241,6 +236,13 @@
       "topic": "What TikTok's algorithm rewards in 2026 that it didn't in 2024",
       "slug": "tiktok-rewards-micro-niche-hooks-2026",
       "published": "2026-11-30"
+    },
+    {
+      "id": "t21",
+      "category": "INDUSTRY",
+      "topic": "What brand safety means for AI-generated content",
+      "slug": "ai-generated-ads-brand-safety-filters",
+      "published": "2026-12-07"
     }
   ]
 }
