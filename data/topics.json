@@ -1,11 +1,6 @@
 {
   "queue": [
     {
-      "id": "t22",
-      "category": "META ADS",
-      "topic": "Building a UGC pipeline that doesn't rely on influencers"
-    },
-    {
       "id": "t23",
       "category": "INDUSTRY",
       "topic": "Email marketing isn't dead, your flows are just lazy"
@@ -243,6 +238,13 @@
       "topic": "What brand safety means for AI-generated content",
       "slug": "ai-generated-ads-brand-safety-filters",
       "published": "2026-12-07"
+    },
+    {
+      "id": "t22",
+      "category": "META ADS",
+      "topic": "Building a UGC pipeline that doesn't rely on influencers",
+      "slug": "ugc-pipeline-without-influencers",
+      "published": "2026-12-14"
     }
   ]
 }
