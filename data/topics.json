@@ -1,11 +1,6 @@
 {
   "queue": [
     {
-      "id": "t23",
-      "category": "INDUSTRY",
-      "topic": "Email marketing isn't dead, your flows are just lazy"
-    },
-    {
       "id": "t24",
       "category": "AI & MARKETING",
       "topic": "The AI tools every lean marketing team should actually be using"
@@ -245,6 +240,13 @@
       "topic": "Building a UGC pipeline that doesn't rely on influencers",
       "slug": "ugc-pipeline-without-influencers",
       "published": "2026-12-14"
+    },
+    {
+      "id": "t23",
+      "category": "INDUSTRY",
+      "topic": "Email marketing isn't dead, your flows are just lazy",
+      "slug": "email-flows-lazy-not-dead",
+      "published": "2026-12-21"
     }
   ]
 }
