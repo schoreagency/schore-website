@@ -1,11 +1,6 @@
 {
   "queue": [
     {
-      "id": "t24",
-      "category": "AI & MARKETING",
-      "topic": "The AI tools every lean marketing team should actually be using"
-    },
-    {
       "id": "t25",
       "category": "GOOGLE ADS",
       "topic": "YouTube ads inside Google Ads: an underused acquisition channel"
@@ -247,6 +242,13 @@
       "topic": "Email marketing isn't dead, your flows are just lazy",
       "slug": "email-flows-lazy-not-dead",
       "published": "2026-12-21"
+    },
+    {
+      "id": "t24",
+      "category": "AI & MARKETING",
+      "topic": "The AI tools every lean marketing team should actually be using",
+      "slug": "lean-marketing-ai-tools",
+      "published": "2026-12-28"
     }
   ]
 }
